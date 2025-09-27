@@ -10,8 +10,8 @@ Built with **React**, **TailwindCSS**, and tested using **Jest + React Testing L
 # Clone the repository:
 
 ```bash
-git clone 
-cd product-catalog-app
+git clone https://github.com/veenaurkude/Product-Catalog-App.git
+cd Product-Catalog-App
 ```
 
 
