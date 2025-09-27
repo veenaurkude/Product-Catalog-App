@@ -12,19 +12,23 @@ Built with **React**, **TailwindCSS**, and tested using **Jest + React Testing L
 ```bash
 git clone 
 cd product-catalog-app
+```
 
 
-Install dependencies:
+# Install dependencies:
 
+```bash
 npm install
+```
 
-Run the development server:
+# Run the development server:
 
+```bash
 npm run dev
+```
 
 
-
-Short Explanation:
+# Short Explanation:
 
 The app is built with React functional components + hooks for state management.
 
@@ -32,7 +36,7 @@ TailwindCSS is used for styling and responsiveness.
 
 Products are fetched from a mock API (dummyjson.com).
 
-Features include:
+# Features include:
 
 Landing Page with header, footer, and login button (UI only).
 
