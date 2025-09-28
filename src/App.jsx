@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -31,10 +30,17 @@ const App = () => {
 
   return (
     <div className="flex flex-col min-h-screen">
-      <Header cartCount={cartItems.length} onCartClick={() => setIsCartOpen(true)} />
-      <main className="flex-1 container mx-auto p-4">
-        <ProductList products={products} addToCart={addToCart} />
+      <Header
+        cartCount={cartItems.length}
+        onCartClick={() => setIsCartOpen(true)}
+      />
+
+      <main className="flex-1 bg-gray-50">
+        <div className="container mx-auto p-6 max-w-7xl">
+          <ProductList products={products} addToCart={addToCart} />
+        </div>
       </main>
+
       <Footer />
 
       {/* Slide-Out Cart Drawer */}

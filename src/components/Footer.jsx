@@ -2,8 +2,9 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-800 text-white text-center p-4 mt-4">
-      &copy; 2025 - Product Catalog App. All rights reserved.
+    <footer className="bg-slate-900 text-gray-300 text-center py-4 mt-6">
+      &copy; {new Date().getFullYear()} Product Catalog App. All rights
+      reserved.
     </footer>
   );
 };
